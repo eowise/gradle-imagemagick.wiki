@@ -1,4 +1,4 @@
-# Magick
+This task wrap the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line executable.
 
 ```groovy
 task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
@@ -25,6 +25,8 @@ task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
 You can add a [stack](http://www.imagemagick.org/script/command-line-processing.php#stack) with the `stack` closure.
 
 ## `files`
+
+`files` is used to specify the input files processed by the task.
 
 ## `to`
 
