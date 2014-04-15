@@ -1,1 +1,6 @@
-Welcome to the gradle-imagemagick wiki!
+# Table of Contents
+
+* Installation
+* Tasks
+  * Magick
+  * ImageInfo
