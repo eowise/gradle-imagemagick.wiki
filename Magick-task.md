@@ -5,15 +5,7 @@ There is an exemple of Magick task :
 ```groovy
 task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
     convert {
-        stack {
-            +clone
-            -background('black')
-            -shadow('25x3+0+1.5')
-        }
-        +swap
-        -background('none')
-        -layers('merge')
-        +repage
+        -resize('50%')
     }
     files fileTree('img', { include: '*.png' })
     to 'outputDir'
