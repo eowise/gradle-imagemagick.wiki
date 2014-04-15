@@ -3,7 +3,7 @@
 * Introduction
 * Installation
 * Tasks
-  * [[Magick]]
+  * [[Magick|Magick task]]
   * ImageInfo
 * Use cases
   * Resize images
