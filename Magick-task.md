@@ -21,8 +21,21 @@ You can add a [stack](http://www.imagemagick.org/script/command-line-processing.
 
 ### `files`
 
+```groovy
+public void files(String path, PatternSet pattern)
+```
+
 `files` is used to specify the input files processed by the task.
 
-### `to`
+### `into`
+
+```groovy
+public void into(String path)
+public void into(Closure closure)
+```
 
 ### `rename`
+
+```groovy
+public void rename(Closure closure)
+```
