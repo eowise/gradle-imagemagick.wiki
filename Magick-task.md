@@ -15,20 +15,20 @@ task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
 
 ### `convert`
 
-#### Signature
+##### Signature
 
 ```groovy
 public void convert(Closure closure)
 ```
 `convert` accepts a closure witch is converted to a string and added as arguments to the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line.
 
-#### Parameters
+##### Parameters
 
 You can add a [stack](http://www.imagemagick.org/script/command-line-processing.php#stack) with the `stack` closure.
 
 ### `files`
 
-#### Signature
+##### Signature
 
 ```groovy
 public void files(String path, PatternSet pattern)
@@ -36,9 +36,19 @@ public void files(String path, PatternSet pattern)
 
 `files` is used to specify the input files processed by the task.
 
+##### Parameters
+
+<dl>
+  <dt>path</dt>
+  <dd>Is something people use sometimes.</dd>
+
+  <dt>pattern</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
+
 ### `into`
 
-#### Signature
+##### Signature
 
 ```groovy
 public void into(String path)
@@ -47,7 +57,7 @@ public void into(Closure closure)
 
 ### `rename`
 
-#### Signature
+##### Signature
 
 ```groovy
 public void rename(Closure closure)
