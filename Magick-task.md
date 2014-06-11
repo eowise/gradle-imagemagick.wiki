@@ -11,11 +11,13 @@ There is an exemple of Magick task :
 
 ```groovy
 task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
-    convert {
+    from 'img', { include: '*.png' }
+    into 'outputDir'
+    actions {
+        inputFile()
         -resize('50%')
+        outputFile()
     }
-    files fileTree('img', { include: '*.png' })
-    to 'outputDir'
 }
 ```
 ## Magick methods
