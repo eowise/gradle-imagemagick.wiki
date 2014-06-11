@@ -7,5 +7,6 @@
   * ImageInfo
 * Use cases
   * Resize images
-  * Convert svg to png
+  * Convert SVG to PNG
   * Generate nine-patches
+  * (Create Android assets from SVG)[Create Android assets from SVG]
