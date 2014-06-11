@@ -21,12 +21,12 @@ task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
 ```
 ## Magick methods
 
-### `convert`
+### `actions`
 
 ```groovy
-public void convert(Closure closure)
+public void actions(Closure closure)
 ```
-`convert` accepts a closure witch is converted to a string and added as arguments to the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line.
+`actions` accepts a closure witch is converted to a string and added as arguments to the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line.
 
 You can add a [stack](http://www.imagemagick.org/script/command-line-processing.php#stack) with the `stack` closure.
 
