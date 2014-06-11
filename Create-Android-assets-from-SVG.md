@@ -1,0 +1,1 @@
+# Create Android assets from SVG
