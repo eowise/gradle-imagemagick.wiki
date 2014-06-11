@@ -1,7 +1,7 @@
 * [Methods](#magick-methods)
   * from
   * into
-  * convert
+  * actions
 * Examples
 
 This task wrap the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line executable. To use the Magick task, you must provide a set of files to process with the `files()` method, and a sequence of actions applied to theses files with the `convert()` method. You can also provide an output directory for processed files witch can be renamed on the fly. 
@@ -13,6 +13,7 @@ task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
     from 'img', { include: '*.png' }
     into 'outputDir'
     actions {
+        -background('none')
         inputFile()
         -resize('50%')
         outputFile()
@@ -26,7 +27,10 @@ task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
 ```groovy
 public void actions(Closure closure)
 ```
-`actions` accepts a closure witch is converted to a string and added as arguments to the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line.
+`actions` closure is converted to a string and added as arguments to the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line.
+
+The example above is translated to `-background none test.png -resize 50% test.png`.
+
 
 You can add a [stack](http://www.imagemagick.org/script/command-line-processing.php#stack) with the `stack` closure.
 
