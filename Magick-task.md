@@ -1,8 +1,7 @@
 * [Methods](#magick-methods)
-  * convert
-  * files
+  * from
   * into
-  * rename
+  * convert
 * Examples
 
 This task wrap the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line executable. To use the Magick task, you must provide a set of files to process with the `files()` method, and a sequence of actions applied to theses files with the `convert()` method. You can also provide an output directory for processed files witch can be renamed on the fly. 
@@ -31,13 +30,13 @@ public void convert(Closure closure)
 
 You can add a [stack](http://www.imagemagick.org/script/command-line-processing.php#stack) with the `stack` closure.
 
-### `files`
+### `from`
 
 ```groovy
-public void files(String path, PatternSet pattern)
+public void from(String path, PatternSet pattern)
 ```
 
-`files` is used to specify the input files processed by the task.
+`from` is used to specify the input files processed by the task.
 
 <dl>
   <dt>path</dt>
@@ -52,10 +51,4 @@ public void files(String path, PatternSet pattern)
 ```groovy
 public void into(String path)
 public void into(Closure closure)
-```
-
-### `rename`
-
-```groovy
-public void rename(Closure closure)
 ```
