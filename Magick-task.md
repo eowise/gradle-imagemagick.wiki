@@ -1,5 +1,5 @@
 * [Methods](#magick-methods)
-  * from
+  * convert
   * into
   * actions
 * Examples
@@ -11,7 +11,7 @@ There is an exemple of Magick task :
 <a name="example"></a>
 ```groovy
 task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
-    from 'img', { include: '*.png' }
+    convert 'img', { include: '*.png' }
     into 'outputDir'
     actions {
         -background('none')
@@ -23,25 +23,13 @@ task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
 ```
 ## Magick methods
 
-### `actions`
+### `convert`
 
 ```groovy
-public void actions(Closure closure)
-```
-`actions` closure is converted to a string and added as arguments to the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line.
-
-The example [above](#example) is translated to `-background none test.png -resize 50% test.png`.
-
-
-You can add a [stack](http://www.imagemagick.org/script/command-line-processing.php#stack) with the `stack` closure.
-
-### `from`
-
-```groovy
-public void from(String path, PatternSet pattern)
+public void convert(String path, PatternSet pattern)
 ```
 
-`from` is used to specify the input files processed by the task.
+`convert` is used to specify the input files processed by the task.
 
 <dl>
   <dt>path</dt>
@@ -57,3 +45,14 @@ public void from(String path, PatternSet pattern)
 public void into(String path)
 public void into(Closure closure)
 ```
+
+### `actions`
+
+```groovy
+public void actions(Closure closure)
+```
+`actions` closure is converted to a string and added as arguments to the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line.
+
+The example [above](#example) is translated to `-background none test.png -resize 50% test.png`.
+
+You can add a [stack](http://www.imagemagick.org/script/command-line-processing.php#stack) with the `stack` closure.
