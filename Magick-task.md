@@ -10,7 +10,7 @@ There is an exemple of Magick task :
 
 <a name="example"></a>
 ```groovy
-task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
+task resize(type: com.eowise.imagemagick.tasks.Magick) {
     convert 'img', { include: '*.png' }
     into 'outputDir'
     actions {
