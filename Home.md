@@ -10,3 +10,4 @@
   * Convert SVG to PNG
   * Generate nine-patches
   * [[Create Android assets from SVG|Create Android assets from SVG]]
+  * [[Add shadow|Add shadow]]
