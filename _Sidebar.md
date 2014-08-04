@@ -1,6 +1,6 @@
 #Table of contents
 
-* [[Introduction]]
+* [[Home]]
 * [[Installation]]
 * Tasks
   * [[Magick task]]
