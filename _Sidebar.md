@@ -1,11 +1,11 @@
 #Table of contents
 
-* [[Home]]
-* [[Installation]]
-* Tasks
+* **[[Home]]**
+* **[[Installation]]**
+* **Tasks**
   * [[Magick task]]
   * [[ImageInfo task]]
-* Use cases
+* **Use cases**
   * [[Resize images]]
   * [[Convert SVG to PNG]]
   * [[Generate nine-patches]]
