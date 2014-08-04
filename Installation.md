@@ -1,5 +1,3 @@
-## Install
-
 ```groovy
 buildscript {
   repositories {
