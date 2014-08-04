@@ -1,11 +1,13 @@
-* Introduction
-* Installation
+#Table of contents
+
+* [[Introduction]]
+* [[Installation]]
 * Tasks
-  * [[Magick|Magick task]]
-  * ImageInfo
+  * [[Magick task]]
+  * [[ImageInfo task]]
 * Use cases
-  * Resize images
-  * Convert SVG to PNG
-  * Generate nine-patches
-  * [[Create Android assets from SVG|Create Android assets from SVG]]
-  * [[Add shadow|Add shadow]]
+  * [[Resize images]]
+  * [[Convert SVG to PNG]]
+  * [[Generate nine-patches]]
+  * [[Create Android assets from SVG]]
+  * [[Add shadow]]
