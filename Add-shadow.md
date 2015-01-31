@@ -1,6 +1,6 @@
 ```groovy
 task addShadow(type: com.eowise.imagemagick.tasks.Magick) {
-    convert 'img', { include: '*.png' }
+    convert 'img', { include '*.png' }
     into 'outputDir'
     actions {
         inputFile()
