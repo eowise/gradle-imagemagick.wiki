@@ -11,7 +11,7 @@ There is an exemple of Magick task :
 <a name="example"></a>
 ```groovy
 task resize(type: com.eowise.imagemagick.tasks.Magick) {
-    convert 'img', { include: '*.png' }
+    convert 'img', { include '*.png' }
     into 'outputDir'
     actions {
         -background('none')
