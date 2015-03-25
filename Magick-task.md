@@ -33,10 +33,10 @@ public void convert(String path, PatternSet pattern)
 
 <dl>
   <dt>path</dt>
-  <dd>Is something people use sometimes.</dd>
+  <dd>This is the base path where are input files</dd>
 
   <dt>pattern</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+  <dd>A [PatternFilterable](https://www.gradle.org/docs/current/javadoc/org/gradle/api/tasks/util/PatternFilterable.html) used to select input files</dd>
 </dl>
 
 ### `into`
