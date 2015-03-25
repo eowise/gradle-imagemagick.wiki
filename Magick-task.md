@@ -36,7 +36,7 @@ public void convert(String path, PatternSet pattern)
   <dd>This is the base path where are input files</dd>
 
   <dt>pattern</dt>
-  <dd>A [PatternFilterable](https://www.gradle.org/docs/current/javadoc/org/gradle/api/tasks/util/PatternFilterable.html) used to select input files</dd>
+  <dd>A <a href="https://www.gradle.org/docs/current/javadoc/org/gradle/api/tasks/util/PatternFilterable.html">PatternFilterable</a> used to select input files</dd>
 </dl>
 
 ### `into`
