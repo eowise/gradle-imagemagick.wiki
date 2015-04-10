@@ -1,1 +1,11 @@
-Apologies for the intrusion, could you notify @kheremos when this page of the wiki has content?  I could not find your email, and acatinon@eowise.com bounced back. 
+```groovy
+task resize(type: com.eowise.imagemagick.tasks.Magick) {
+    convert 'img', { include '*.png' }
+    into 'outputDir'
+    actions {
+        inputFile()
+        -resize('50%')
+        outputFile()
+    }
+}
+```
