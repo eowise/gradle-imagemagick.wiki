@@ -2,7 +2,7 @@
 buildscript {
     repositories {
         maven {
-            url: 'https://oss.sonatype.org/content/repositories/snapshots/'
+            url 'https://oss.sonatype.org/content/repositories/snapshots/'
         }
     }
 
