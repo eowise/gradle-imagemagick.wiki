@@ -1,3 +1,17 @@
+Latest Build
+```groovy
+buildscript {
+    repositories {
+        mavenCentral()
+    }
+
+    dependencies {
+        classpath 'com.eowise:gradle-imagemagick:0.4.0'
+    }
+}
+
+```
+Snapshot Build
 ```groovy
 buildscript {
     repositories {
