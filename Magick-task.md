@@ -4,7 +4,7 @@
   * actions
 * Examples
 
-This task wrap the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line executable. To use the Magick task, you must provide a set of files to process with the `convert()` method, and a sequence of actions applied to theses files with the `actions()` method. You can also provide an output directory for processed files witch can be renamed on the fly. 
+This task wrap the [ImageMagick convert](http://www.imagemagick.org/script/convert.php) command line executable. To use the Magick task, you must provide a set of files to process with the `convert()` method, and a sequence of actions applied to theses files with the `actions()` method. You can also provide an output directory for processed files which can be renamed on the fly. 
 
 There is an exemple of Magick task :
 
